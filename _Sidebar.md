@@ -1,5 +1,5 @@
-### [[Home]]
-### [[Installation]]
-### [[Usage]]
+[[Home]]
+[[Installation]]
+[[Usage]]
 * [[Activity Codes]]
 * [[Bugs]]
