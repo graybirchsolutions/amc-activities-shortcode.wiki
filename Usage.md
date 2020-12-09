@@ -12,7 +12,7 @@ A shortcode can be a simple shortcode, comprised of the **shortcode name** enclo
 
 `[sitemap]`
 
-or a shortcode can be complex, consisting of the **shortcode name** and a set of *mandatory* and/or *optional* parameters
+or a shortcode can be complex, consisting of the **shortcode name** *and* a set of *mandatory* and/or *optional* parameters
 
 `[instagram url=https://instagram.com/username width=320]`
 
@@ -24,15 +24,15 @@ A shortcode *parameter* consists of `keyword=value` strings enclosed in the squa
 
 tells the shortcode to retrieve the Instagram feed from the specific user's URL.
 
-Shortcodes cannot just be placed randomly on a page or post. Using the new [WordPress Block Editor](https://wordpress.com/support/wordpress-editor/), you need to add a **Shortcode** block to the page or post. If you try to include a shortcode in a text block, WordPress will generally ignore it at treat it as common text.
+Shortcodes cannot just be placed randomly on a page or post. Using the new [WordPress Block Editor](https://wordpress.com/support/wordpress-editor/), you need to add a **Shortcode** block to the page or post. If you try to include a shortcode in a simple text block, WordPress will generally ignore it and treat it as common text.
 
 If you are using page builders like Elementor or Beaver Builder, you will find **shortcode** elements to add to a page.
 
-We won't try to documnent the myriad of methods to **add shortcodes** to a site. Suffice to say that *this* shortcode can be added wherever shortcodes are supported.
+We won't try to document the myriad of methods to **add shortcodes** to a site. Suffice to say that *this* shortcode can be added wherever shortcodes are supported.
 
 ## The AMC Activities Shortcode
 
-The ***AMC Activities Shortcode*** can be used on any page or post where shortcodes are supported. The shortcode is a complex shortcode with both mandatory (**chapter**) and optional (**committee, activity, display, and limit**) parameters.
+The ***AMC Activities Shortcode*** can be used on any page or post where shortcodes are supported. The shortcode is a complex shortcode with both mandatory (**chapter**) and optional (**committee, activity, display, & limit**) parameters.
 
 The shortcode is `[amc_activities]` and supports multiple parameters as follows:
 
@@ -50,7 +50,7 @@ The shortcode accepts the following parameters:
 * **limit** - Optional, default = 0 (unlimited). The number of upcoming events to display.
 * **display** - Optional, either *short* or *long*, default = *short*.  
 
-See [[Activity Codes]] for the list of valid chapter, committee and activity codes/IDs.
+See [[Activity Codes]] for the list of the valid chapter, committee, and activity codes/IDs.
 
 The following forms are valid:
 
@@ -66,7 +66,7 @@ The following forms are valid:
 
 ## Note
 
-The AMC XML API only allows you to retrieve future events. The API does not accept a *from* date or other start qualifier. The API cannot query for past events. The API will always return events in date order with the *nearest* events first followed by the remaining events in order of start date.
+The AMC XML API only allows you to retrieve future events. The API does not accept a *from* date or other start qualifiers. The API cannot query for past events. The API will always return events in date order with the *nearest* events first followed by the remaining events in order of start date.
 
 The AMC Activities Shortcode can *only* return upcoming (future) events from *today's date* limited by the number of events to return (`limit=<xx>`)
 
