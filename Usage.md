@@ -9,7 +9,7 @@ A shortcode is a special string enclosed in brackets that tells WordPress to rep
 
 ```
 
-The text `amc-actdb-shortcode` is the shortcode itself. The rest of the text contains optional parameters to tell the shortcode what events to retrieve and how to display them.
+The text `amc_activities` is the shortcode itself. The rest of the code block contains optional parameters to tell the shortcode what events to retrieve and how to display them. 
 
 * **chapter** - Required. The Chapter ID used to filter the events (e.g. 2 = Boston Chapter)
 * **committee** - Optional. The Committee ID used to filter the events (e.g. 10 = Hiking Committee)
@@ -17,7 +17,10 @@ The text `amc-actdb-shortcode` is the shortcode itself. The rest of the text con
 * **limit** - Optional, default = 10. The number of upcoming events to display.
 * **display** - Optional, either *short* or *long*, default = *short*.  
 
+See [[Activity Codes]] for the list of valid codes and IDs.
+
 
 If you are using the new WordPress block editor, search for the shortcode block and insert it into your page or post. Add the shortcode to the block so that it looks like this:
 
-![Add Short Code in Block Editor](https://github.com/marty-graybirch/amc-actdb-shortcode/blob/master/assets/img/AddShortCode.png)
+
+[[https://github.com/marty-graybirch/amc-actdb-shortcode/blob/master/assets/img/AddShortCode.png|alt=Insert Shortcode Block]]
