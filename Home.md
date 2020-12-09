@@ -1,6 +1,6 @@
 # Welcome to the AMC Activities Shortcode WordPress Plugin
 
-This plugin was created to help AMC chapters and committees who publish their websites using WordPress.
+This plugin was created to help AMC Chapters and Committees who publish their websites using WordPress.
 
 The plugin allows the WordPress admin to add a "shortcode" to any WordPress page or post that will render
 a list of upcoming activities retrieved directly from the AMC Activities Database at https://activities.outdoors.org. The screenshot
