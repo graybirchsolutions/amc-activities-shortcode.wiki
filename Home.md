@@ -8,6 +8,6 @@ below is an example of the short form display.
 
 ![Sample Screenshot](https://github.com/marty-graybirch/amc-actdb-shortcode/blob/master/assets/img/EventListExample.png)
 
-The event titles are linked directly to the corresponding event on activities.outdoors.org.
+The event titles are linked directly to the corresponding event on https://activities.outdoors.org.
 
 Please see the [[Usage]] page for details on using this shortcode on your website.
