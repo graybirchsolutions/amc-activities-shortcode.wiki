@@ -66,7 +66,7 @@ The following forms are valid:
 
 ## Note
 
-The AMC XML API only allows you to retrieve future events. The API does not accept a *from* date or other start qualifiers. The API cannot query for past events. The API will always return events in date order with the *nearest* events first followed by the remaining events in order of start date.
+The AMC XML API only allows you to retrieve future events. The API does not accept a *from* date or other start qualifiers. The API cannot query for past events. The API will *always* return events in date order with the *next* event first followed by the remaining events in order of start date.
 
 The AMC Activities Shortcode can *only* return upcoming (future) events from *today's date* limited by the number of events to return (`limit=<xx>`)
 
