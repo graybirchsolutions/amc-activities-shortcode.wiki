@@ -207,7 +207,7 @@ Activity Codes identify the type of activity.
 
 A single Committee may run events using different Activity Codes. For example, the Paddling Committee might run Whitewater, Flatwater, and Sea Kayak trips. Using Chapter + Committee + Activity Code in the shortcode parameters allows the user to select only those Committee events in a single Activity category. Using Chapter + Committee *without* the Activity Code in the shortcode will return all activity types registered for the Committee.
 
-A single Activity Code may be in use across multiple Committees. For example, Paddling trips may be run by the Paddling Committee, the Young Members Committee, and the Families Committee. Using just the Chapter and Activity code will show all events in a specific category across multiple Committees.
+A single Activity Code may be in use across multiple Committees. For example, Paddling trips may be run by the Paddling Committee, the Young Members Committee, and the Families Committee. Using just the Chapter + Activity Code in the shortcode will show all events in a specific category across multiple Committees.
 
 
 |Activity Name|Activity Code|
