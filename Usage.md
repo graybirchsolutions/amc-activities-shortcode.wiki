@@ -8,23 +8,11 @@ WordPress defines a **shortcode** as follows:
 
 A shortcode is a special string enclosed in square brackets `[]` that tells WordPress to replace the shortcode with content whenever the page is loaded. 
 
-A shortcode can be a simple shortcode, comprised of the **shortcode name** enclosed in square brackets
+A shortcode can be a simple shortcode, comprised of the **shortcode name** enclosed in square brackets - `[sitemap]` - or a shortcode can be complex, consisting of the **shortcode name** *and* a set of *mandatory* and/or *optional* parameters - `[instagram url=https://instagram.com/username width=320]`
 
-`[sitemap]`
+A shortcode *parameter* consists of `keyword=value` strings enclosed in the square brackets *after* the shortcode name. The parameter `url=https://instagram.com/username` tells the shortcode to retrieve the Instagram feed from the specific user's URL.
 
-or a shortcode can be complex, consisting of the **shortcode name** *and* a set of *mandatory* and/or *optional* parameters
-
-`[instagram url=https://instagram.com/username width=320]`
-
-Here the shortcode is `instagram` and the shortcode accepts both mandatory (`url=<link>`) and optional (`width=<width>`) parameters.
-
-A shortcode *parameter* consists of `keyword=value` strings enclosed in the square brackets *after* the shortcode name. The parameter
-
-`url=https://instagram.com/username` 
-
-tells the shortcode to retrieve the Instagram feed from the specific user's URL.
-
-Shortcodes cannot just be placed randomly on a page or post. Using the new [WordPress Block Editor](https://wordpress.com/support/wordpress-editor/), you need to add a **Shortcode** block to the page or post. If you try to include a shortcode in a simple text block, WordPress will generally ignore it and treat it as common text.
+Shortcodes cannot just be placed randomly on a page or post. Using the new [WordPress Block Editor](https://wordpress.com/support/wordpress-editor/), you need to add a **Shortcode** block to the page or post. If you try to include a shortcode in a simple text block, WordPress will generally ignore it and treat it as regular text.
 
 If you are using page builders like Elementor or Beaver Builder, you will find **shortcode** elements to add to a page.
 
