@@ -38,7 +38,7 @@ The shortcode is `[amc_activities]` and supports multiple parameters as follows:
 
 ```
 
-[amc_activities chapter=xx committee=xx activity=xx display=short|long limit=xx]
+[amc_activities chapter=xx committee=xx activity=xx limit=xx]
 
 ```
 
@@ -48,7 +48,6 @@ The shortcode accepts the following parameters:
 * **committee** - Optional. The Committee ID used to filter the events (e.g. **commitee=10** is the Hiking Committee)
 * **activity** - Optional. The Activity ID used to filter the events (e.g. **activity=23** is the Snowshoeing Activity)
 * **limit** - Optional, default = 0 (unlimited). The number of upcoming events to display.
-* **display** - Optional, either *short* or *long*, default = *short*.  
 
 See [[Activity Codes]] for the list of the valid chapter, committee, and activity codes/IDs.
 
@@ -61,8 +60,6 @@ The following forms are valid:
 `[amc_activities chapter=2 activites=13]` - all Boston Chapter, Paddling Activites (regardless of Committee)
 
 `[amc_activities chapter=2 committee=36 activities=15 limit=5]` - next 5 events from Boston Chapter, Paddling Committee, Sea Kayak activities
-
-`[amc_activities chapter=2 committee=36 activities=15 limit=10 dispay=long]` - next 10 events from Boston Chapter, Paddling Committee, Sea Kayak activities displayed in `long` format
 
 ## Note
 
