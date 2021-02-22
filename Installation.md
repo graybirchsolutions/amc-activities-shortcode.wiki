@@ -1,5 +1,3 @@
-# Installing the Plugin
-
 ## Requirements
 
 * WordPress >= 5.2
