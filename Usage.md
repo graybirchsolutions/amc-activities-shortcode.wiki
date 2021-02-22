@@ -8,7 +8,9 @@ WordPress defines a **shortcode** as follows:
 
 A shortcode is a special string enclosed in square brackets `[]` that tells WordPress to replace the shortcode with content whenever the page is loaded. 
 
-A shortcode is comprised of the **shortcode name** followed by a set of *mandatory* and/or *optional* parameters. For example, WordPress includes an Instagram shortcode to display recent photos that looks like this:, `[instagram url=https://instagram.com/username width=320]`
+A shortcode is comprised of the **shortcode name** followed by a set of *mandatory* and/or *optional* parameters. For example, WordPress includes an Instagram shortcode to display recent photos that looks like this: 
+
+`[instagram url=https://instagram.com/username width=320]`
 
 Shortcodes cannot just be placed randomly on a page or post. Using the new [WordPress Block Editor](https://wordpress.com/support/wordpress-editor/), you need to add a **Shortcode** block to the page or post. If you try to include a shortcode in a simple text block, WordPress will generally ignore it and treat it as regular text.
 
