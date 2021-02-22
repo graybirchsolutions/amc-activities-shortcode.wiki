@@ -8,9 +8,7 @@ WordPress defines a **shortcode** as follows:
 
 A shortcode is a special string enclosed in square brackets `[]` that tells WordPress to replace the shortcode with content whenever the page is loaded. 
 
-A shortcode can be a simple shortcode, comprised of the **shortcode name** enclosed in square brackets - `[sitemap]` - or a shortcode can be complex, consisting of the **shortcode name** *and* a set of *mandatory* and/or *optional* parameters - `[instagram url=https://instagram.com/username width=320]`
-
-A shortcode *parameter* consists of `keyword=value` strings enclosed in the square brackets *after* the shortcode name. The parameter `url=https://instagram.com/username` tells the shortcode to retrieve the Instagram feed from the specific user's URL.
+A shortcode is comprised of the **shortcode name** followed by a set of *mandatory* and/or *optional* parameters. For example, WordPress includes an Instagram shortcode to display recent photos that looks like this:, `[instagram url=https://instagram.com/username width=320]`
 
 Shortcodes cannot just be placed randomly on a page or post. Using the new [WordPress Block Editor](https://wordpress.com/support/wordpress-editor/), you need to add a **Shortcode** block to the page or post. If you try to include a shortcode in a simple text block, WordPress will generally ignore it and treat it as regular text.
 
@@ -20,9 +18,7 @@ We won't try to document the myriad of methods to **add shortcodes** to a site. 
 
 ## The AMC Activities Shortcode
 
-The ***AMC Activities Shortcode*** can be used on any page or post where shortcodes are supported. The shortcode is a complex shortcode with both mandatory (**chapter**) and optional (**committee, activity, display, & limit**) parameters.
-
-The shortcode is `[amc_activities]` and supports multiple parameters as follows:
+The ***AMC Activities Shortcode*** can be used on any page or post where shortcodes are supported. The shortcode has both mandatory (**chapter**) and optional (**committee, activity & limit**) parameters and looks like this:
 
 ```
 
@@ -51,7 +47,7 @@ The following forms are valid:
 
 ## Note
 
-The AMC XML API only allows you to retrieve future events. The API does not accept a *from* date or other start qualifiers. The API cannot query for past events. The API will *always* return events in date order with the *next* event first followed by the remaining events in order of start date.
+The AMC's API only allows you to retrieve future events. The API does not accept a *from* date or other start qualifiers. The API cannot query for past events. The API will *always* return events in date order with the *next* event first followed by the remaining events in order of start date.
 
 The AMC Activities Shortcode can *only* return upcoming (future) events from *today's date* limited by the number of events to return (`limit=<xx>`)
 
