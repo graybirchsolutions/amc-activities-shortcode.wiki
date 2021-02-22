@@ -1,7 +1,3 @@
-# Using the AMC Activities Shortcode
-
-## ... a bit about shortcodes ...
-
 WordPress defines a **shortcode** as follows:
 
 > A **shortcode** lets you do nifty things with very little effort. Think of a **shortcode** as a *shortcut* to add features to your website that would normally require lots of complicated computer code and technical ability.
