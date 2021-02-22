@@ -4,7 +4,7 @@
 
 * WordPress >= 5.2
 * PHP >= 7.1
-* Any modern browser - we don't support Internet Explorer
+* Any modern browser (We don't support Internet Explorer!)
 
 The plugin *may* work with older software, but we haven't tested on older versions and won't address bugs reported against older software.
 
@@ -27,6 +27,6 @@ Simply **Deactivate** and then **Remove** the plugin from the WordPress dashboar
 
 The plugin doesn't add anything to the database or write anything to your disk. The shortcode will, of course, stop working once the plugin is removed and you'll have to go remove the shortcode from any pages you used it on.
 
-## Upgrades
+## Updates
 
-We are working on hooks to allow the plugin to be updated from the WordPress dashboard, but for now, you will have to remove the old version and re-install the new version.
+Updates to the plugin will be published in GitHub as a new release and will be made available through the WordPress dashboard just like any other WordPress plugin. When you see the new version notification on the Plugins or Updates page, you can elect to update to the latest release by clicking on the link or button.
