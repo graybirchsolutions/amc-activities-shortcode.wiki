@@ -3,4 +3,4 @@
 * [[Installation]]
 * [[Usage]]
     * [[Activity Codes]]
-    * [[Bugs]]
+* [[Bugs]]
