@@ -7,7 +7,7 @@ a list of upcoming activities retrieved directly from the AMC Activities Databas
 
 Please see the [[Usage]] page for details on how to use this plugin.
 
-The screenshot below is an example of the short form display.
+The screenshot below is an example of the list display.
 
 ***
 
